@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Practicando Flexbox</title>
+    <style>
+      /* Estilos básicos para visualizar mejor */
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+
+      .contenedor {
+        display: flex;
+        align-items: flex-start;
+        height: 200px;
+        background-color: #f0f0f0;
+        padding: 10px;
+        margin-bottom: 20px;
+      }
+
+      .item {
+        width: 200px;
+        flex: 0 1 200px;
+        background-color: #4caf50;
+        color: white;
+        padding: 20px;
+        margin: 5px;
+        text-align: center;
+      }
+      .item:nth-child(2) {
+        align-self: flex-end; /* Solo el segundo item alineado abajo */
+      }
+
+      .item:nth-child(1) {
+        align-self: center;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Experimentando con Flexbox</h1>
+
+    <h2>Ejemplo básico</h2>
+    <div class="contenedor">
+      <div class="item">Item 1</div>
+      <div class="item">Item 2</div>
+      <div class="item">Item 3</div>
+    </div>
+  </body>
+</html>
