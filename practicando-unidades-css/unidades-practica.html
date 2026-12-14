@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Practicando Unidades CSS</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 20px;
+      }
+
+      .ejemplo {
+        margin-bottom: 40px;
+        padding: 20px;
+        background-color: #f0f0f0;
+        border: 2px solid #333;
+      }
+
+      .caja {
+        background-color: #4caf50;
+        color: white;
+        padding: 20px;
+        margin: 10px 0;
+      }
+
+      .contenedor {
+        background-color: #ddd;
+        padding: 20px;
+        border: 2px dashed #666;
+      }
+
+      .test-px {
+        padding: 16px;
+        background-color: lightblue;
+        margin: 10px 0;
+      }
+
+      .test-em {
+        padding: 1em; /* 20px porque el padre tiene font-size 20px */
+        background-color: lightcoral;
+        margin: 10px 0;
+      }
+
+      .test-rem {
+        padding: 1rem; /* 16px porque html tiene 16px por defecto */
+        background-color: lightgreen;
+        margin: 10px 0;
+      }
+
+      .caja {
+        width: 50vw; /* 50% del ancho del viewport */
+        height: 30vh; /* 30% de la altura del viewport */
+      }
+
+      /* Aquí irán tus experimentos */
+    </style>
+  </head>
+  <body>
+    <h1>Experimentando con Unidades CSS</h1>
+
+    <div class="ejemplo">
+      <h2>Ejemplo 1</h2>
+      <div class="caja">Esta es una caja de prueba</div>
+    </div>
+
+    <div class="ejemplo">
+      <h2>Ejemplo 2</h2>
+      <div class="contenedor">
+        <div class="caja">Caja dentro de contenedor</div>
+      </div>
+    </div>
+    <div class="ejemplo">
+      <h2>Comparando unidades</h2>
+
+      <div style="font-size: 20px">
+        Contenedor con font-size 20px
+
+        <div class="test-px">Padding en píxeles: 16px (siempre 16px)</div>
+
+        <div class="test-em">Padding en em: 1em (20px, basado en el padre)</div>
+
+        <div class="test-rem">Padding en rem: 1rem (16px, basado en html)</div>
+      </div>
+    </div>
+  </body>
+</html>

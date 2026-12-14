@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Dashboard Grid</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 2rem;
+        background-color: #f0f0f0;
+      }
+
+      .dashboard {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(3, 200px);
+        gap: 1.5rem;
+      }
+
+      .widget {
+        background-color: white;
+        padding: 1.5rem;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      .widget h3 {
+        margin-top: 0;
+        color: #333;
+      }
+
+      .widget-grande {
+        grid-column: span 2;
+        grid-row: span 2;
+      }
+
+      .widget-ancho {
+        grid-column: span 2;
+      }
+
+      .widget-alto {
+        grid-row: span 2;
+      }
+
+      @media (max-width: 768px) {
+        .dashboard {
+          grid-template-columns: 1fr;
+          grid-template-rows: auto;
+        }
+
+        .widget-grande,
+        .widget-ancho,
+        .widget-alto {
+          grid-column: span 1;
+          grid-row: span 1;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Dashboard</h1>
+
+    <div class="dashboard">
+      <div class="widget widget-grande">
+        <h3>Estadísticas Principales</h3>
+        <p>Gráfico grande aquí...</p>
+      </div>
+
+      <div class="widget">
+        <h3>Usuarios Activos</h3>
+        <p>1,234</p>
+      </div>
+
+      <div class="widget">
+        <h3>Ventas Hoy</h3>
+        <p>$5,678</p>
+      </div>
+
+      <div class="widget widget-ancho">
+        <h3>Actividad Reciente</h3>
+        <p>Lista de actividades...</p>
+      </div>
+
+      <div class="widget">
+        <h3>Mensajes</h3>
+        <p>45 nuevos</p>
+      </div>
+
+      <div class="widget">
+        <h3>Tareas</h3>
+        <p>12 pendientes</p>
+      </div>
+    </div>
+  </body>
+</html>

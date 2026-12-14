@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Practicando CSS Grid</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+
+      .contenedor {
+        background-color: #f0f0f0;
+        padding: 10px;
+        margin-bottom: 30px;
+        border: 2px solid #333;
+      }
+
+      .item {
+        background-color: #4caf50;
+        color: white;
+        padding: 20px;
+        text-align: center;
+        border: 1px solid white;
+      }
+
+      .contenedor {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Experimentando con CSS Grid</h1>
+
+    <h2>Grid básico</h2>
+    <div class="contenedor">
+      <div class="item 1">1</div>
+      <div class="item 2">2</div>
+      <div class="item 3">3</div>
+      <div class="item 4">4</div>
+      <div class="item 5">5</div>
+      <div class="item 6">6</div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,30 @@
+
+/*RESET BASICO*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*VARIABLES DE COLORES*/
+:root {
+  --color-primario: hsl(9 94% 67);
+  --color-secundario: hsl(9 59% 54);
+  --color-texto: hsl(0 0% 0);
+  --color-fondo: hsl(66 63% 74);
+}
+
+body {
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1rem;
+  padding: 10px;
+  margin: 20px;
+}
+
+header{
+  display: flexbox;
+}
+
+.contenedor-imagenes {
+  display: grid;
+}
